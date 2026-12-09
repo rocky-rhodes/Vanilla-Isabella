@@ -2,98 +2,129 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Recipe Title</title>
-  <style>
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: Georgia, serif;
-      color: #f5f0eb;
-      background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url("pictures/IMG_1635.JPG");
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-    }
-
-    .menu-btn {
-      position: fixed;
-      top: 25px;
-      right: 25px;
-      background: transparent;
-      border: none;
-      cursor: pointer;
-      padding: 8px;
-      z-index: 1001;
-    }
-
-    .menu-btn img {
-      width: 32px;
-      height: 32px;
-      display: block;
-    }
-
-    .sidebar{
-      position: fixed;
-      top: 0;
-      right: -260px;
-      width: 240px;
-      height: 100vh;
-      background-color: rgba(25, 20, 18, 0.92);
-      padding-top: 80px;
-      display: flex;
-      flex-direction: column;
-      transition: right 0.3 ease;
-      z-index: 1000;
-    }
-
-    .sidebar.open {
-      right: 0;
-    }
-
-    .sidebar a {
-      color: white;
-      text-decoration: none;
-      font-family: Georgia, serif;
-      font-size: 1.3rem;
-      padding: 15px 30px;
-    }
-
-    .recipe-sheet {
-      max-width: 900px;
-      margin: 60px auto;
-      padding: 40px;
-      background-color: rgba(25, 20, 18, 0.88);
-      border-radius: 6px;
-    }
-    
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipe Title - The Bakebook</title>
+  <link rel="stylesheet" href="../style.css">
 </head>
-  <body>
+<body>
 
-    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
-      <img src="icons/list.svg" alt="Menu">
-    </button>
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+    <img src="../icons/list.svg" alt="Menu">
+  </button>
 
-    <nav class="sidear" id="sidebar">
-      <a href="index.html">Home</a>
-      <a href="recipes.html">Recipes</a>
-      <a href="about.html">About</a>
-    </nav>
+  <nav class="sidebar" id="sidebar">
+    <a href="../index.html">Home</a>
+    <a href="../recipes.html">Recipes</a>
+    <a href="../about.html">About</a>
+  </nav>
 
-    <main class="recipe-sheet">
-      <!-- Placeholder -->
-    </main>
+  <main class="recipe-sheet">
+    <a href="../recipes.html" class="back-link">&larr; Back to Recipes</a>
 
-    <script>
-      function toggleMenu() {
-        document.getElementById("sidebar").classList.toggle("open");
-      }
-    </script>
-    
-  </body>
+    <header class="recipe-header">
+      <div class="header-info">
+        <h1>Recipe Title</h1>
+        <p class="recipe-description">A short description of the bake—its texture, flavor notes, or serving idea.</p>
+
+        <ul class="recipe-specs">
+          <li><strong>Prep time:</strong> 30 min</li>
+          <li><strong>Bake time:</strong> 40 min</li>
+          <li><strong>Preheat:</strong> 180°C (top/bottom heat)</li>
+          <li><strong>Pan size:</strong> 1 loaf pan (approx. 25 cm) / 12 slices</li>
+        </ul>
+      </div>
+
+      <div class="header-photo">
+        <img src="../pictures/placeholder.jpg" alt="Finished bake">
+      </div>
+    </header>
+
+    <div class="recipe-body">
+      <section class="ingredients-column">
+        <h2 class="section-title">Ingredients</h2>
+
+        <!-- Group 1 -->
+        <ul class="ingredient-group">
+          <li>
+            <span class="ing-qty">20 g</span>
+            <span class="ing-name"><strong>butter</strong>, softened</span>
+          </li>
+          <li>
+            <span class="ing-qty">3 tbsp</span>
+            <span class="ing-name"><strong>liquid honey</strong></span>
+          </li>
+        </ul>
+
+        <!-- Group 2 -->
+        <ul class="ingredient-group">
+          <li>
+            <span class="ing-qty">150 g</span>
+            <span class="ing-name"><strong>sugar</strong></span>
+          </li>
+          <li>
+            <span class="ing-qty">100 g</span>
+            <span class="ing-name"><strong>flour</strong></span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="steps-column">
+        <h2 class="section-title">Preparation</h2>
+
+        <!-- Step 1 -->
+        <div class="step-item">
+          <div class="step-header">
+            <span class="step-badge">1</span>
+            <span class="step-line"></span>
+          </div>
+
+          <ul class="step-mini-ingredients">
+            <li>
+              <span class="ing-qty">20 g</span>
+              <span class="ing-name"><strong>butter</strong>, softened</span>
+            </li>
+            <li>
+              <span class="ing-qty">3 tbsp</span>
+              <span class="ing-name"><strong>liquid honey</strong></span>
+            </li>
+          </ul>
+
+          <p class="step-text">
+            Mix the softened butter and honey together, then spread evenly across the bottom of the lined baking pan.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-item">
+          <div class="step-header">
+            <span class="step-badge">2</span>
+            <span class="step-line"></span>
+          </div>
+
+          <ul class="step-mini-ingredients">
+            <li>
+              <span class="ing-qty">150 g</span>
+              <span class="ing-name"><strong>sugar</strong></span>
+            </li>
+            <li>
+              <span class="ing-qty">100 g</span>
+              <span class="ing-name"><strong>flour</strong></span>
+            </li>
+          </ul>
+
+          <p class="step-text">
+            Whisk in the sugar, fold in the flour gently, and bake in the lower half of the preheated oven until golden.
+          </p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("open");
+    }
+  </script>
+
+</body>
 </html>
-  
