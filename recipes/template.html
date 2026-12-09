@@ -91,6 +91,64 @@
       color: #dcd3cb;
       margin-bottom: 25px;
     }
+
+    .recipe-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 16px 20px;
+      background-color: rgba(255, 255, 255, 0.06);
+      border-left: 3px solid #d4b89c;
+      margin-bottom: 30px;
+      font-size: 0.95rem;
+    }
+
+    .recipe-image {
+      width: 100%;
+      max-height: 450px;
+      object-fit: cover;
+      border-radius: 6px;
+      margin-bottom: 35px;
+    }
+
+    .recipe-content {
+      display: grid;
+      grid-template-columns: 1fr 1.6fr;
+      gap: 40px;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      padding-bottom: 8px;
+      margin-top: 0;
+    }
+
+    ul, ol {
+      padding-left: 20px;
+      line-height: 1.8;
+    }
+
+    li {
+      margin-bottom: 10px;
+    }
+
+    .notes {
+      margin-top: 40px;
+      padding: 20px;
+      background-color: rgba(255, 255, 255, 0.05);
+      border-radius: 6px;
+    }
+
+    @media (max-width: 650px) {
+      .recipe-content {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 2.2rem;
+      }
+    }
     
   </style>
 </head>
+  
