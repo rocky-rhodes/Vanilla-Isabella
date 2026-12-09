@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Recipes - The Bakebook</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+    <img src="icons/list.svg" alt="Menu">
+  </button>
+
+  <nav class="sidebar" id="sidebar">
+    <a href="index.html">Home</a>
+    <a href="recipes.html">Recipes</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <main class="recipe-sheet">
+    <h1>Recipes</h1>
+    <p><a href="recipes/template.html" class="back-link">Open Recipe Template &rarr;</a></p>
+  </main>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById("sidebar").classList.toggle("open");
+    }
+  </script>
+
+</body>
+</html>
